@@ -1,0 +1,88 @@
+# German translation of the Topology Gauges module.
+# This file is distributed under the same license as the module.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Topology Gauges Module\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 15:00+0000\n"
+"PO-Revision-Date: 2026-12-23 00:27+0000\n"
+"Last-Translator: \n"
+"Language-Team: none\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "A bar and a dial need a maximum: set one if the check reports none."
+msgstr ""
+"Balken und Tacho brauchen ein Maximum: eines eintragen, wenn der Check "
+"keines meldet."
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid ""
+"A gauge that is not green has a colored frame, counts as a problem of its "
+"group and at the tab of the plan, and stays when the plan shows only the "
+"problems"
+msgstr ""
+"Eine Anzeige, die nicht grün ist, bekommt einen farbigen Rahmen, zählt als "
+"Problem ihrer Gruppe und am Tab des Plans und bleibt stehen, wenn der Plan "
+"nur die Probleme zeigt"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Always blue"
+msgstr "Immer blau"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "As the check says"
+msgstr "Wie der Check meldet"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Bar"
+msgstr "Balken"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "By the state of the service"
+msgstr "Nach dem Zustand des Service"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "By the thresholds"
+msgstr "Nach den Schwellwerten"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Color"
+msgstr "Farbe"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Count as a problem"
+msgstr "Als Problem zählen"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Dial"
+msgstr "Tacho"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Drag the corner to size it."
+msgstr "Zum Ändern der Größe an der Ecke ziehen."
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Gauge"
+msgstr "Anzeige"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Number"
+msgstr "Zahl"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "One value of the performance data of a service"
+msgstr "Ein Wert aus den Performancedaten eines Service"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Unit"
+msgstr "Einheit"
+
+#: library/Topologygauges/ProvidedHook/Gauges.php
+msgid "Value"
+msgstr "Wert"
