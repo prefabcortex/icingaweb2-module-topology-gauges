@@ -1,0 +1,8 @@
+Module: topologygauges
+Version: 1.0.0
+Requires:
+  Libraries: icinga-php-library (>=1.2.0)
+  Modules: topology (>=1.0.0)
+Description: Topology Gauges
+  Gauges for the plans of the topology module: a value of a service as a big
+  number, a bar or a dial, colored by its thresholds.
